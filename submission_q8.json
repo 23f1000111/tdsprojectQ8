@@ -1,0 +1,7 @@
+{
+  "prompt": "A highly realistic, architectural photograph of a large, brutalist concrete staircase in an empty, echoing modern atrium. This is an incredible optical illusion: every single individual step on the staircase is visibly and physically slanted noticeably downwards towards the floor. However, the global, overall structure of the entire staircase impossibly sweeps upwards, connecting a low floor on the left to a higher ceiling balcony on the right. The macro-structure clearly goes up, but every individual micro-element points sharply down. Escher-esque surrealism, mind-bending, photorealistic, cinematic dramatic lighting, sharp focus, real physical scene, no text, no people, no diagrams.",
+  "model": "Imagen 3",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "A photorealistic staircase where every individual small step is slanted sharply downwards, but the overall structure impossibly leads upwards, visually proving that a local trend can contradict the global structure.",
+  "publish_email": true
+}
